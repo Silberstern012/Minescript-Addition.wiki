@@ -17,9 +17,9 @@ Functions of version 1.0.1:
 > getScoreboard(board)
 - Returns all information from the selected scoreboard as json
 - available boards are:
-- `sidebar`
-- `list`
-- `belowname`
+- `sidebar`, `list`, `belowname`
+- example: `getScoreboard("sidebar")`
+
 
 > getBossbars()
 - Returns all information from the bossbars as json
