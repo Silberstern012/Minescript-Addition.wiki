@@ -14,4 +14,5 @@ Functions of version 1.0.1:
 
 
 Automatically installed extension file
+
 only some version fixes
