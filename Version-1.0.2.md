@@ -1,4 +1,4 @@
-Functions of version 1.0.1:
+Functions of version 1.0.2:
 
 ## Break and Place
 
