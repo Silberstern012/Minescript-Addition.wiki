@@ -30,9 +30,9 @@ Functions of version 1.0.1:
 - example: `selectBlock(10, 5, 20, 1, 0, 1)`
 
 > unselectBlock(x, y, z)
-- removes the border from the 
+- removes the border at the blockpoition
 
-
-
+> unselectAll()
+- removes all borders
 
 Automatically installing extension file
