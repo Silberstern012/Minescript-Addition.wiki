@@ -1,4 +1,7 @@
 Functions of version 1.0.1:
+
+## Break and Place
+
 > breakBlock(x, y, z)
 - it breakes the block at the given position
 - you must be near this block but must not look at it
