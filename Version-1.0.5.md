@@ -1,4 +1,7 @@
-Functions of version 1.0.1:
+Functions of version 1.0.5:
+
+## Break and Place
+
 > breakBlock(x, y, z)
 - it breakes the block at the given position
 - you must be near this block but must not look at it
@@ -11,6 +14,8 @@ Functions of version 1.0.1:
 - it places the block from your offhand at the given position
 - you must be near this block but must not look at it
 
+## Scoreboard
+
 > getScoreboards()
 - Returns all information from the scoreboards as json
 
@@ -20,10 +25,11 @@ Functions of version 1.0.1:
 - `sidebar`, `list`, `belowname`
 - example: `getScoreboard("sidebar")`
 
-
 > getBossbars()
 - Returns all information from the bossbars as json
 
+## Select
+not visible behind a block
 > selectBlock(x, y, z, r, g, b)
 - creates a colored border at the blockposition
 - important for coloring, it only works 1 and 0
@@ -34,5 +40,7 @@ Functions of version 1.0.1:
 
 > unselectAll()
 - removes all borders
+
+
 
 Automatically installing extension file
